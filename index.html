@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Belajar Form</title>
+</head>
+<body>
+    <div class="container">
+        <form id="biodataform" action="" method="post">
+            <h2>Formulir biodata diri</h2>
+            <label for="name">Nama lengkap</label>
+            <input 
+                type="text" 
+                name="name" 
+                id="name" 
+                placeholder="Masukan Nama Lengkap" 
+                required
+            />
+            <label for="alamat">Alamat </label>
+            <input 
+                type="text" 
+                name="alamat" 
+                id="alamat" 
+                placeholder="Masukan Alamat" 
+                required
+            />
+            <label for="sekolah">Sekolah </label>
+            <input 
+                type="text" 
+                name="sekolah" 
+                id="sekolah" 
+                placeholder="Masukan Sekolah" 
+                required
+            />
+            <label for="hobi">Hobi </label>
+            <input 
+                type="text" 
+                name="hobi" 
+                id="hobi" 
+                placeholder="Masukan Hobi" 
+                required
+            />
+            <label for="keterangan">Keterangan </label>
+            <input 
+                type="text" 
+                name="keterangan" 
+                id="keterangan" 
+                placeholder="Masukan Keterangan"
+                required
+            />
+            <label for="country">Negara</label>
+            <select name="country" id="country">
+                <option value="Indonesia">Indonesia</option>
+                <option value="Rusia">Rusia</option>
+                <option value="Jepang">Jepang</option>
+                </select>
+            <label for="gender">Jenis Kelamin</label> 
+            <select name="gender" id="gender"> 
+                <option value="Laki-Laki">Laki-Laki</option>
+                <option value="Perempuan">Perempuan</option>
+            </select>
+                   
+            
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+
+    <div class="container-output" id="output">
+        <ul>
+            <li id="username-output"></li>
+            <li id="alamat-output"></li>
+            <li id="sekolah-output"></li>
+            <li id="hobi-output"></li>
+            <li id="keterangan-output"></li>
+            <li id="country-output"></li>
+            <li id="gender-output"></li>
+        </ul>   
+    </div>
+
+    <script src="function.js"></script>   
+</body>
+</html>
